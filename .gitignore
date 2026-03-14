@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# Test Reports
+test-output/
+
+# Logs
+*.log
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+
+# IDE - Eclipse
+.settings/
+.classpath
+.project
